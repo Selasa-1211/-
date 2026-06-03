@@ -1,0 +1,296 @@
+
+*{
+	font-family: '微軟正黑體';
+	line-height: 1.7;
+}
+
+
+/* 最上方標題欄的樣式 */
+.top-title-bar {
+    background-color:#8c97ab; /* 這裡可以自由換成你想要的純色（例如客家茶文化沉穩的深棕色） */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* 微微的陰影，讓標題欄更有層次感 */
+}
+
+/* 標題文字樣式 */
+.main-title {
+    color: #ffffff;            /* 文字顏色（白色） */
+    font-size: 2.2rem;         /* 文字大小 */
+    font-weight: 700;          /* 字體加粗 */
+    letter-spacing: 6px;       /* 字與字之間的間距，看起來更有質感 */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3); /* 文字微陰影 */
+}
+
+/* 響應式優化：在手機版時，字體稍微縮小一點點，避免換行 */
+@media (max-width: 576px) {
+    .main-title {
+        font-size: 1.8rem;
+        letter-spacing: 4px;
+    }
+}
+
+/* 1. 地圖容器：這是關鍵，必須設為 relative */
+.map-container {
+    position: relative;
+    display: inline-block; /* 讓容器大小與圖片一致 */
+    overflow: hidden;    /* 防止標記超出地圖範圍 */
+}
+
+/* 2. 地圖底圖：確保它按預期顯示 */
+.map-base {
+    display: block;
+    width: 100%; /* 響應式地圖 */
+    height: 100%;
+}
+
+/* 3. 所有標記的共同樣式：必須設為 absolute */
+.map-marker {
+    position: absolute;
+    /* 預設樣式，例如大小 */
+    width: 200px; 
+    height: 150px;
+    z-index: 10; /* 確保標記在地圖上方 */
+	cursor: pointer;
+	transition: .3 ease-in-out;
+}
+.map-marker:hover {
+    transform: scale(1.2); /* 滑鼠移過去稍微放大，增加互動感 */
+}
+
+/* 4. 個別標記的位置調整：使用 id 來精確控制 top 和 left */
+#map-1 {
+    top: 137px;    /* 距離地圖頂部 50px */
+    right: 650px;  /* 距離地圖左側 120px */
+}
+
+#map-2 {
+    top: 725px;   /* 距離地圖頂部 150px */
+    left: 645px;  /* 距離地圖左側 200px */
+	transform: scale(1.1);
+}
+#map-2:hover{
+	transform: scale(1.3);
+}
+
+#map-3 {
+    top: 450px;   /* 距離地圖頂部 150px */
+    right: 430px;  /* 距離地圖左側 200px */
+}
+
+#map-4 {
+    top: 395px;   /* 距離地圖頂部 150px */
+    left: 510px;  /* 距離地圖左側 200px */
+}
+
+#map-5 {
+    top: 580px;   /* 距離地圖頂部 150px */
+    left: 175px;  /* 距離地圖左側 200px */
+}
+
+#map-6 {
+    top: 718px;   /* 距離地圖頂部 150px */
+    left: 920px;  /* 距離地圖左側 200px */
+	transform: scale(1.2);
+}
+#map-6:hover{
+	transform: scale(1.4);
+}
+
+#map-7 {
+    top: 395px;   /* 距離地圖頂部 150px */
+    left: 150px;  /* 距離地圖左側 200px */
+}
+
+#map-8 {
+    top: 290px;   /* 距離地圖頂部 150px */
+    right: 780px;  /* 距離地圖左側 200px */
+	transform: scale(0.8);
+}
+#map-8:hover{
+	transform: scale(1);
+}
+
+#map-9 {
+    top: -20px;   /* 距離地圖頂部 150px */
+    right: 130px;  /* 距離地圖左側 200px */
+}
+
+#map-10 {
+    top: 845px;   /* 距離地圖頂部 150px */
+    left: 320px;  /* 距離地圖左側 200px */
+	transform: scale(0.6);
+}
+#map-10:hover{
+	transform: scale(0.8);
+}
+
+#map-11{
+    top: 355px;   /* 距離地圖頂部 150px */
+    left: 700px;  /* 距離地圖左側 200px */
+}
+
+/*======================modal====================*/
+
+.btn-close{
+	background-color: transparent;
+	color: #fff;
+	border: none;
+	font-size: 3.2rem;
+	margin-top: -20px;
+}
+
+
+/*======================印章====================*/
+
+/* 1. 控制「圖片彼此之間的左右間距」 */
+.custom-gallery {
+    /* Bootstrap 5 可以直接用 g-3 或 g-4 控制間距，
+       或者在 CSS 用 gap 控制（如果 row 有啟用 flex） */
+    --bs-gutter-x: 15px; /* 數字越大，左右間距越寬 */
+    --bs-gutter-y: 20px; /* 數字越大，上下兩排的間距越寬 */
+}
+
+/* 2. 圖片的外層容器：用來控制微調「上下左右位置」 */
+.custom-gallery .img-wrapper {
+    position: relative;
+    overflow: hidden; /* 如果圖片位移不想超出格子，可以留著 */
+    
+    /* 這裡可以自由調整個別或全部的上下外距 */
+    margin-top: 30px;    /* 往下推 */
+    margin-bottom: -20px; /* 往上推 */
+    
+    /* 如果你想讓整組圖片往左或往右微調，可以用 transform */
+    /* transform: translateX(5px); */ /* 正數往右，負數往左 */
+}
+
+/* 3. 確保圖片乖乖服貼 */
+.custom-gallery .img-wrapper img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease; /* 順便加個滑入微動效，不想要可刪除 */
+}
+
+/* 4. 【進階：滑鼠懸停效果】（選擇性使用） */
+.custom-gallery .img-wrapper img:hover {
+    transform: scale(1.05); /* 滑鼠滑過去圖片會微微放大，很有質感 */
+	cursor: pointer;
+}
+
+.seal-text{
+	text-align: center;
+	font-size: 20px;
+	margin-top: 10px;
+	font-weight: bold;
+}
+
+/* 放大發光閃爍 5 下的動畫效果 */
+.map-marker-flash {
+    /* 0.5秒一個循環，總共播 5 次 (5) */
+    animation: markerFlashGlow 0.8s ease-in-out 3;
+    position: absolute;
+    z-index: 999 !important; /* 確保閃爍時在最上層 */
+}
+
+@keyframes markerFlashGlow {
+    0% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 0px rgba(255, 215, 0, 0));
+    }
+    50% {
+        transform: scale(1.2); /* 放大 1.4 倍 */
+        /* 金黃色發光效果，如果是別的顏色可以修改 rgba */
+        filter: drop-shadow(0 0 15px rgba(255, 200, 0, 1)) drop-shadow(0 0 5px rgba(255, 150, 0, 1)); 
+    }
+    100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 0px rgba(255, 215, 0, 0));
+    }
+}
+
+
+/* 自訂集章按鈕的樣式優化（搭配 Bootstrap 4） */
+.stamp-btn {
+    font-size: 1.1rem;
+    border-radius: 50px; /* 圓角膠囊按鈕，比較好看 */
+    transition: all 0.3s ease;
+}
+
+/* 蓋章成功的印章動畫（完美流暢版） */
+.stamped-animation {
+    /* 1. 強制以圖片正中央為縮放中心點 */
+    transform-origin: center center; 
+    
+    /* 2. 動畫播完後，停留在 100% 的狀態，且拉高優先權以防被 hover 打亂 */
+    animation: bounceStamp 0.7s cubic-bezier(0.25, 1, 0.5, 1) forwards !important;
+    
+    /* 3. 在動畫進行的 0.7 秒內，暫時忽略滑鼠的任何 hover 觸發，防止抖動 */
+    pointer-events: none; 
+}
+
+@keyframes bounceStamp {
+    0% {
+        transform: scale(1); /* 從原本的大小出發 */
+        filter: drop-shadow(0 0 0px rgba(40, 167, 69, 0));
+    }
+    15% {
+        transform: scale(0.85); /* 快速收回（蓄力準備往下蓋） */
+        opacity: 0.8;
+    }
+    45% {
+        transform: scale(1.25); /* 砰！重重蓋下去（瞬間變彩色放大） */
+        filter: drop-shadow(0 0 12px rgba(40, 167, 69, 0.7));
+        opacity: 1;
+    }
+    70% {
+        transform: scale(0.95); /* 稍微彈回 */
+    }
+    100% {
+        transform: scale(1); /* 完美定格 */
+        filter: drop-shadow(0 0 4px rgba(40, 167, 69, 0.3));
+    }
+}
+
+
+
+
+/* ==========================================================================
+   📱 專屬手機版設定（螢幕寬度 576px 以下才啟動）
+   ========================================================================== */
+@media (max-width: 576px) {
+    
+    /* 1. 防止手機網頁因為地圖太大而產生全頁晃動或外露 */
+    body {
+        overflow-x: hidden;
+    }
+
+    /* 2. 在手機上啟動滑動視窗 */
+    .map-scroll-viewport {
+        width: 100%;
+        overflow-x: auto; /* 開啟左右滑動 */
+        -webkit-overflow-scrolling: touch; /* 讓手機滑動更流暢 */
+        margin-bottom: 20px;
+    }
+
+    /* 3. 關鍵強制作法：強制地圖在手機上「不縮小、維持放大」 */
+    /* 註：1400px 請根據你原本「地圖底圖.png」實際的精細寬度調整，
+       這樣你本來寫的 top/left 座標在手機上就絕對不會歪掉、不會亂飄。 */
+    .map-container {
+        width: 1400px !important; 
+        display: block !important;
+        overflow: visible !important;
+    }
+
+    /* 4. 確保地圖底圖在手機上跟著容器一起大，不要縮小 */
+    .map-base {
+        width: 100% !important;
+        height: auto !important;
+        display: block;
+    }
+
+    /* 5. 自由選擇：因為手機上地圖放大了，標記可以稍微縮小（例如寬度改成 130px）看起來比例比較精緻。
+       它一樣會像貼紙一樣，牢牢黏在你設定好的地圖位置上，跟著背景一起滑動！ */
+    .map-marker {
+        width: 130px !important; 
+        height: auto !important;
+    }
+}

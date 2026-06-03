@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>新埔女路</title>
+    <!-- Bootstrap -->
+	<link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+	  <link href="css/all.css" rel="stylesheet">
+	  <link href="css/index.css" rel="stylesheet">
+	
+  </head>
+  <body>
+  	<!-- body code goes here -->
+
+	 <header class="top-title-bar text-center py-4">
+    <div class="container">
+      <h1 class="main-title mb-0">漫遊新埔</h1>
+    </div>
+  </header>
+	  
+	  <div class="map-scroll-viewport">
+	  
+	  <div class="map-container">
+        <img src="image/地圖底圖.png" alt="地圖" class="map-base">
+
+        <img src="image/中美茶室.png" alt="茶杯標記" class="map-marker" id="map-1" data-toggle="modal" 
+         data-target="#modalmap-1">
+
+        <img src="image/劉氏家廟.png" alt="指南針標記" class="map-marker" id="map-2" data-toggle="modal" 
+         data-target="#modalmap-2">
+		  
+		  <img src="image/客家導覽館.png" alt="指南針標記" class="map-marker" id="map-3" data-toggle="modal" data-target="#modalmap-3">
+		  
+		  <img src="image/廣合宮.png" alt="指南針標記" class="map-marker" id="map-4" data-toggle="modal" data-target="#modalmap-4">
+		  
+		  <img src="image/張氏家廟.png" alt="指南針標記" class="map-marker" id="map-5" data-toggle="modal" data-target="#modalmap-5">
+		  
+		  <img src="image/朱氏家廟.png" alt="指南針標記" class="map-marker" id="map-6" data-toggle="modal" data-target="#modalmap-6">
+		  
+		  <img src="image/柿染坊.png" alt="指南針標記" class="map-marker" id="map-7" data-toggle="modal" data-target="#modalmap-7">
+		  
+		  <img src="image/義順製冰廠.png" alt="指南針標記" class="map-marker" id="map-8" data-toggle="modal" data-target="#modalmap-8">
+		  
+		  <img src="image/范氏家廟.png" alt="指南針標記" class="map-marker" id="map-9" data-toggle="modal" data-target="#modalmap-9">
+		  
+		  <img src="image/遊客中心.png" alt="指南針標記" class="map-marker" id="map-10" data-toggle="modal" data-target="#modalmap-10">
+		  
+		  <img src="image/陳氏宗祠.png" alt="指南針標記" class="map-marker" id="map-11" data-toggle="modal" data-target="#modalmap-11">
+    </div>
+		  
+		  </div>
+	  
+	  
+	  
+	  <!--====================modal======================-->
+	  
+	 <!--=====map-1=====-->
+<div class="modal fade" id="modalmap-1" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> 
+    <div class="modal-content" style="position: relative; overflow: hidden;">
+      
+      <!-- 關閉按鈕：加上專屬包覆，確保不與下方內容衝突 -->
+      <div style="position: absolute; top: 10px; right: 15px; z-index: 1050;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close" style="color: white; text-shadow: 1px 1px 3px rgba(0,0,0,0.8); line-height: 1; margin: 0; padding: 0;">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+        <!-- 主圖片 -->
+        <img src="image/圖中美茶室.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <!-- 文字與集章按鈕容器 -->
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">中美茶室</h3>
+          <p class="text-secondary lh-lg mb-4">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;新竹新埔是個純樸內斂的客家小鎮，離市區不遠，交通便利，美食聚集，成為假日漫遊的好去處。除了吃喝玩樂，新埔還有台灣第一間合法營業的百年茶室「中美茶室」。<br>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 中美茶室成立超過百年，經歷日治時期燒毀新埔庄、椪柑產業興盛等等，幾度起起落落，見證當地文史發展，因此特別具有意義。目前中美茶室仍在營業，等待客人上門喝茶、唱歌。
+			  
+			 
+          </p>
+			
+           <div class="text-center d-block clearfix mt-3" style="position: relative; z-index: 10;">
+            <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-1">
+              集章
+            </button>
+				</div>          
+        
+			</div>
+        
+      </div>
+		
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-2=====-->
+<div class="modal fade" id="modalmap-2" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖劉氏家廟.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">劉氏家廟</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;劉家祠建於清同治三（1864）年，是一座單進三橫的建築，正身部份為五開間，目前作為祭祀及辦公使用。兩側橫屋各為三開間，中央具有廳堂功能，又可稱為南北廳。右外橫屋現則作為管理員居住之空間。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+劉家祠素有「匾額多、燕尾多、功名多」三多的美譽，劉家祠的祖先廳的門楣上，懸有「劉氏家廟」、「文魁」、「恩元」、「藜照東瀛」、「本支百世」與「源遠流長」等匾額，均具歷史價值；祠堂正身為五開間翹鵝屋脊，而兩側橫屋均設有廊廳，廊廳部份屋頂亦為翹鵝屋脊，故有燕尾多之稱；而劉氏一族人才濟濟，具有功名者多，故有此三多之美譽。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-2">
+        集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-3=====-->
+<div class="modal fade" id="modalmap-3" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖宗祠客家文化導覽館.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">宗祠客家文化導覽館</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;新埔宗祠客家文化導覽館原本是日據時代歷任新埔國小校長的宿舍，是新埔鎮唯一的日式宿舍。從史料研究來看，這座宿舍建於民國前10年，當時是由日本政府興建，供新埔國小的歷任校長居住之用。宿舍的佔地面積約為25平方公尺，是在日治時期興建的，結構包括木構和RC（鋼筋混凝土），已經有超過一百年的歷史。於2012年經過整理和修復後，成為了現在的宗祠導覽館。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-3">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-4=====-->
+<div class="modal fade" id="modalmap-4" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖廣和宮.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">廣和宮</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;位於新竹縣新埔鎮中正路608號的新埔廣和宮，當地人稱為「王爺宮」，卻非奉祀五府千歲等王爺信仰，而主祀三山國王，因客家人稱三山國王為「王爺」。由於三山國王為客家人特有信仰，客家人移墾臺灣後，也將這個信仰帶入臺灣，因此廣和宮也是新埔地區客家人的信仰中心，更是當地遠近馳名的廟宇之一。
+			  <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+廣和宮最大的特色，莫過於在建築上的「對場作」，這與屏東縣萬丹鄉的萬惠宮相同，就是以中軸線為界，左右木雕分別由兩組師傅施工，所以左右兩邊的吊筒、雀替、獅座都不太一樣，因此出自不同的師傅之手。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-4">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-5=====-->
+<div class="modal fade" id="modalmap-5" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖張氏家廟.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">張氏家廟</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;張氏家廟，俗稱張家祠，為張雲龍於清同治七（1868）年所創建，家祠於同治九（1870）年竣工。原建築物為二層樓、雙堂之建築格局，在當時可謂富麗堂皇，可惜在光緒二十一（1895）年遭日軍焚毀。後於明治四十一（1908）年，由張修德予以重建，改為一堂二橫規模，後擴建為一堂三橫規模。前有寬闊的禾埕，天井與禾埕間有斗子砌圍牆分隔內外，天井為石板鋪面，與祠堂相互輝映。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+家廟正身為五開間，前為寬敞的步口廊，正堂入口為三關六扇門作法，典雅肅穆，門上懸掛「張氏家廟」匾額。堂內供奉張氏祖先牌位，神龕前為雕琢細膩螭虎花罩，上懸掛「忠勇愛國」、「木本水源」匾額，堂內左側掛有張雲龍畫像，為光緒年間作品，並表彰張雲龍生平功績。正堂左右次間及稍間為子孫居住空間，各間均開門，互不相通，是較為少見的作法。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+張氏家廟在建築上與劉家祠相近似，除正身為雙翹鵝（燕尾）之外，正身前垂脊亦加上翹鵝，橫屋中央部分亦為翹鵝作法，頗具特色。張氏家廟牆身多為斗子砌牆面，正身橫屋均有水車堵，堵內有精緻的泥塑裝飾，為本古蹟之特色。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-5">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-6=====-->
+<div class="modal fade" id="modalmap-6" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖朱氏家廟.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">朱氏家廟</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;朱氏家廟位於新埔和平街上，其座向為坐北朝南，前為鳳山溪沖積平原，遙望犁頭山，與劉家祠、潘宅等古蹟相鄰並列，也是新埔眾多家廟之一，於民國九十八（2009）年登錄為新竹縣歷史建築。
+家廟現址原來是朱氏某房子孫之住屋，後因宗親見此地風水極佳，遂提議將此屋改為朱氏家廟，於大正七（1918）年改建為家廟，祭祀朱珍公派下之祖先牌位。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+朱氏家廟為一堂三橫之合院，其堂屋平面格局為五開間之形式，前有步口廊，讓空間更寬敞。步口棟架以簡潔的作法，其餘構件皆不鑿花，整體棟架簡明樸實。明間入口為雙開板門形式，兩側為直櫺窗板門。次間外牆腰身以下為斗子砌磚牆，腰身上方為白灰牆，兩邊次間各開一窗，牆基為石材牆基。屋頂部份為馬背山牆形式，為客家的八角棟頭形式。左右橫屋部份，平面為三開間之格局，明間塌壽退縮。院牆為紅磚構築之磚牆，兩側有紅磚組構之花窗。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+整體建築上，正堂肅穆具儀典性，左右橫屋樸實具生活機能，呈現大正年間朱氏家族對祖先及宗族文化之重視。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-6">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-7=====-->
+<div class="modal fade" id="modalmap-7" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖柿染坊.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">柿染坊</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;新埔旱坑地區發展柿餅加工已將近有160年的悠久歷史，亦可說是一個在地文化的活歷史。柿餅的製造過程中，第一部是清潔洗滌，第二步即是削皮，也因此每年柿餅產季，總會產生大量的廢棄柿子皮，除了有部分民眾將柿子皮食用外，柿子皮幾乎是無用之物。後來，由於環境生態、資源再利用等意識的升高，居民欲將柿子皮加以利用，經過專家、顧問群的協助，新埔開始發展柿染，讓柿子得以提升其藝術文化的附加價值，並透過柿染展現客家手工藝術的深度，讓新埔成了全台唯一發展柿染文化的地區。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-7">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-8=====-->
+<div class="modal fade" id="modalmap-8" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖義順製冰廠.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">義順製冰廠</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;義順製冰廠儼然是很多新埔在地人的私藏冰店──手工煮製原料的傳統工序堅持，街坊間有口皆碑，許多人一吃就是橫跨三代，好食材的名聲更吸引許多外地旅客光顧。
+			  <br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;其中最受歡迎的，便是獨具特色的傳統四果冰棒，還有以客家桔醬製成的金桔冰棒。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-8">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-9=====-->
+<div class="modal fade" id="modalmap-9" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖范氏家廟.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">范氏家廟</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;范氏家廟俗稱范家祠，建於清咸豐八（1858）年，由范日旺、范月福、范雲開等人募資籌建，並於咸豐十（1860）年竣工，是新埔街最早建立之宗祠。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+新埔范氏家廟位於新埔後街，屋後為丘陵地，前為新埔街、鳳山溪河階稻田及鳳山溪，遠處即為犁頭山脈，遠望山巒起伏，整體環境十分幽靜，符合風水擇址之「負陰抱陽」、「前敞後實」觀念，前有明堂，有鳳山溪環繞，遠有朝案，形勢極佳。
+范氏家廟建築為一條龍型式，面寬共五開間，中央三間退縮為步口廊，步口廊寬敞，從天井空間進入步口，有五階高差，階梯寬達三間，也讓整個建築體顯得高聳莊嚴。中央三間有步口廊，形式簡單，具古樸風格，中央即為祖堂大門，採三關六扇門作法，以彰顯本家廟身份，大門上方懸掛「范氏家廟」匾額一方。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+正堂以木隔屏區分為正堂及神龕室兩個空間，隔屏中央飾以花罩，並留設神龕，以強化神龕部位之重要性，祖牌則依序擺放在神龕上，整體感覺十分莊重。神龕下方則奉祀土地龍神，是客家建築特色之一。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-9">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-10=====-->
+<div class="modal fade" id="modalmap-10" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖遊客中心.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">遊客中心</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;新埔鎮以客家人為主要居住族群，因此當地的傳統義民祭、義民爺文化聞名全台，而遊客中心裡更將新埔鎮的人文地產景一一展示給大家，在這裡可以發現客家的奉茶文化、新埔美食、宗祠門面等建築，更可以看見地方農民利用在地農特產手作的製品。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-10">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=====map-11=====-->
+<div class="modal fade" id="modalmap-11" tabindex="-1" aria-labelledby="modalTeahouseLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered"> <div class="modal-content">
+      
+      <div class="modal-header border-0" style="position: absolute; right: 0; z-index: 1;">
+        <button type="button" class="btn-close" data-dismiss="modal" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="modal-body p-0">
+		  <img src="image/圖陳氏家廟.jpg" class="img-fluid w-100 rounded-top" alt="章中美茶室">
+        
+        <div class="p-4">
+          <h3 class="modal-title fw-bold mb-3">陳氏家廟</h3>
+          <p class="text-secondary lh-lg">
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;新埔陳家祠是於清同治七（1868）年由陳朝綱所發起興建，為新埔地區最具代表性之祠堂建築，其規模為二堂二橫帶枕頭槓，面寬五開間，前堂中央三間為步口廊，中央天井兩側為三開間之橫屋，正堂後方為一枕頭槓屋，形成類似三堂二橫之格局，枕頭槓部分呈ㄇ字形單邊敞開式的通廊，為少見的格局。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+前堂中央三開間為步口廊，步口廊兩側牆面有精采的磚雕，入門後為開敞的前堂，堂上木構架還保有百年來的韻味，十分難得。左右兩廊部分為廂房形式，亦為祭祀空間之一。正堂為祭祀陳氏祖先之空間，其建築空間高聳，具有嚴肅的氣氛，敞廳形式的空間與擺設，更顯官家之氣派。正堂之後方還有一個小天井，以開敞的廊連接，形成枕頭槓的形式，為準備祭祀用品及儲藏之空間。<br>
+			  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+明治二十八（1895）年客籍人士抗日，日軍火燒新埔街，當時陳氏宗祠被焚，後於明治三十一（1898）年重修，今日尚留下被火燻黑之窗扇，為當時歷史之見證。
+          </p>
+			
+			<div class="text-center mt-4">
+      <button type="button" class="btn btn-warning px-5 py-2 fw-bold stamp-btn" data-target-seal="#seal-11">
+        <i class="fas fa-stamp mr-2"></i> 集章
+      </button>
+    </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+	  
+	  <!--=================印章======================-->
+	  
+	  <section class="seal">
+  <div class="container-fluid">
+	  <div class="row fade-in custom-gallery">
+      
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-1" style="cursor: pointer;">
+          <img src="image/章中美茶室 暗.png" 
+               id="seal-1" 
+               data-active-src="image/章中美茶室.png" 
+               class="img-fluid" alt="">
+			<p class="seal-text">中美茶室</p>
+        </div>
+      </div>
+      
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-2" style="cursor: pointer;">
+          <img src="image/章劉氏家廟 暗.png" class="img-fluid" alt="" id="seal-2" data-active-src="image/章劉氏家廟.png">
+			<p class="seal-text">劉氏家廟</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-2">
+       <div class="img-wrapper seal-btn" data-target-map="#map-3" style="cursor: pointer;">
+          <img src="image/章客家文化導覽館 暗.png" class="img-fluid" alt="" id="seal-3" data-active-src="image/章客家文化導覽館.png">
+			<p class="seal-text">宗祠客家文化導覽館</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-4" style="cursor: pointer;">
+          <img src="image/章廣合宮 暗.png" class="img-fluid" alt="" id="seal-4" data-active-src="image/章廣合宮.png">
+			<p class="seal-text">廣和宮</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-5" style="cursor: pointer;">
+          <img src="image/章張氏家廟 暗.png" class="img-fluid" alt="" id="seal-5" data-active-src="image/章張氏家廟.png">
+			<p class="seal-text">張氏家廟</p>
+        </div>
+      </div>
+
+      <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-6" style="cursor: pointer;">
+          <img src="image/章朱氏家廟 暗.png" class="img-fluid" alt="" id="seal-6" data-active-src="image/章朱氏家廟.png">
+			<p class="seal-text">朱氏家廟</p>
+        </div>
+      </div>
+	  
+	  <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-7" style="cursor: pointer;">
+          <img src="image/章柿染坊 暗.png" class="img-fluid" alt="" id="seal-7" data-active-src="image/章柿染坊.png">
+			<p class="seal-text">柿染坊</p>
+        </div>
+      </div>
+	  
+	  <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-8" style="cursor: pointer;">
+          <img src="image/章義順製冰廠 暗.png" class="img-fluid" alt="" id="seal-8" data-active-src="image/章義順製冰廠.png">
+			<p class="seal-text">義順製冰廠</p>
+        </div>
+      </div>
+	  
+	  <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-9" style="cursor: pointer;">
+          <img src="image/章范氏家廟 暗.png" class="img-fluid" alt="" id="seal-9" data-active-src="image/章范氏家廟.png">
+			<p class="seal-text">范氏家廟</p>
+        </div>
+      </div>
+	  
+	  <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-10" style="cursor: pointer;">
+          <img src="image/章遊客中心 暗.png" class="img-fluid" alt="" id="seal-10" data-active-src="image/章遊客中心.png">
+			<p class="seal-text">遊客中心</p>
+        </div>
+      </div>
+	  
+	  <div class="col-6 col-md-4 col-lg-2">
+        <div class="img-wrapper seal-btn" data-target-map="#map-11" style="cursor: pointer;">
+          <img src="image/章陳氏宗祠 暗.png" class="img-fluid" alt="" id="seal-11" data-active-src="image/章陳氏宗祠.png">
+			<p class="seal-text">陳氏宗祠</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+	  
+	  
+	  
+	  
+	  
+  
+  <!-- jQuery (necessary for Bootstrap's JavaScript plugins) --> 
+	<script src="js/jquery-3.4.1.min.js"></script>
+	  <script src="js/index.js"></script>
+
+	<!-- Include all compiled plugins (below), or include individual files as needed -->
+	<script src="js/popper.min.js"></script> 
+	<script src="js/bootstrap-4.4.1.js"></script>
+  </body>
+</html>
